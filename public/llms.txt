@@ -1,0 +1,53 @@
+# Ragones — Generative Engine Optimization Map
+
+> A נדל"ן ושיפוצים business.
+
+---
+
+## Pages
+
+### Home
+https://ragones-7bbdac0b.zappy5.app
+
+### Services
+https://ragones-7bbdac0b.zappy5.app/services
+
+### Projects
+https://ragones-7bbdac0b.zappy5.app/projects
+
+### Contact
+https://ragones-7bbdac0b.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://ragones-7bbdac0b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ragones-7bbdac0b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ragones-7bbdac0b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Ragones
+Ragones is a business in the נדל"ן ושיפוצים industry.
+
+## Target Audience
+בעלי דירות יוקרה
+
+## Industry
+נדל"ן ושיפוצים
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://ragones-7bbdac0b.zappy5.app/sitemap.xml
+- **Robots.txt**: https://ragones-7bbdac0b.zappy5.app/robots.txt
